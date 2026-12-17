@@ -1,0 +1,14 @@
+{
+  "name": "grau-brasil-online",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@colyseus/core": "^0.15.0",
+    "@colyseus/ws-transport": "^0.15.3",
+    "@colyseus/schema": "^2.0.36",
+    "express": "^4.21.2"
+  }
+}
